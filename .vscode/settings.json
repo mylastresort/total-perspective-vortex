@@ -1,0 +1,4 @@
+// This interpreter path is managed by pyuvstarter and uv (https://astral.sh/uv)
+{
+    "python.defaultInterpreterPath": "/home/samy/total-perspective-vortex/.venv/bin/python"
+}

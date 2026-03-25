@@ -1,0 +1,78 @@
+# Python Virtual Environments
+/.venv/
+/.venv/
+/venv/
+/ENV/
+/env/
+
+# Python Cache, Compiled Files & Extensions
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Distribution & Packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Test, Coverage & Linter Reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+.cache
+.pytest_cache/
+.hypothesis/
+*.cover
+*.log
+
+# Installer Logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE & Editor Specific
+.vscode/*
+!/.vscode/settings.json
+!/.vscode/tasks.json
+!/.vscode/launch.json
+!/.vscode/extensions.json
+.history/
+.idea/
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints
+
+# Pyuvstarter Specific
+/pyuvstarter_setup_log.json
+
+# Essential patterns by pyuvstarter: Python Virtual Environments
+venv/
+.venv/
+
+data/
+models/

@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Run Current File (uv venv)",
+            "type": "python",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "python": "/home/samy/total-perspective-vortex/.venv/bin/python",
+            "justMyCode": true,
+            "internalConsoleOptions": "neverOpen",
+            "cwd": "${workspaceFolder}",
+            "args": [],
+            "description": "Runs the currently open Python file using the uv-managed virtual environment."
+        }
+    ]
+}
